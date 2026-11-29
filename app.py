@@ -28,11 +28,10 @@ if st.button('Predict'):
  elif sibsp + parch > 10:
    st.warning('Family size seems too large. Please check your input.')
 else:
- input_data = np.array([[pclass, sex, age, sibsp, parch, fare, embarked, family_size, is_alone]])
- prediction = model.predict(input_data)
- probability = model.predict_proba(input_data)[0][1]
- if prediction[0] == 1:
-   st.success(f'Passenger SURVIVED with {probability*100:.2f}% probability')
- else:
-   st.error(f'Passenger DID NOT SURVIVE with {(1-probability)*100:.2f}% probability')
-   
+    input_data = np.array([[pclass, sex, age, sibsp, parch, fare, embarked, family_size, is_alone]])
+    prediction = model.predict(input_data)
+    probability = model.predict_proba(input_data)[0][1]
+    if prediction[0] == 1:
+        st.success(f'Passenger SURVIVED with {probability*100:.2f}% probability')
+    else:
+        st.error(f'Passenger DID NOT SURVIVE with {(1-probability)*100:.2f}% probability')
