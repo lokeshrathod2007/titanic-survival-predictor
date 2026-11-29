@@ -31,7 +31,8 @@ if st.button('Predict'):
         family_size = sibsp + parch + 1
         is_alone = 1 if family_size == 1 else 0
 
-        input_data = np.array([[pclass, sex_val, age, sibsp, parch, fare, embarked_val, family_size, is_alone]])
+        import pandas as pd
+        input_data = pd.DataFrame([[pclass, sex_val, age, sibsp, parch, fare, embarked_val, family_size, is_alone]], columns=['Pclass', 'Sex', 'Age', 'SibSp', 'Parch', 'Fare', 'Embarked', 'FamilySize', 'IsAlone'])
         prediction = model.predict(input_data)
         probability = model.predict_proba(input_data)[0][1]
 
