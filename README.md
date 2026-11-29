@@ -3,9 +3,6 @@ Project Overview
 
 This project predicts whether a Titanic passenger survived or not using Machine Learning. It is built as part of the Machine Learning Fundamentals Mini Project.
 
-Group
-
-Group 1 — ITM Skills University
 
 Dataset
 Source: Kaggle Titanic Dataset
@@ -31,4 +28,4 @@ Install dependencies: pip3 install -r requirements.txt
 Run the app: python3 -m streamlit run app.py
 Deployment
 
-Live app link: (add after deploying to Streamlit Cloud)
+Live app link: https://titanic-survival-predictor-igkpucy27ckqgpcpnbn7z6.streamlit.app
